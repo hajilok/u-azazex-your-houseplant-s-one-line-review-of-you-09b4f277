@@ -6,10 +6,10 @@ import sys
 MAX_CHARS = 199
 DEFAULT_OUTPUT = Path("/output/entry.txt")
 
-# Final championship line (G3-A: 114 bytes, pure ASCII, single-line).
+# Round 2 championship line (E2-09: 96 bytes, pure ASCII, single-line).
 REVIEW = (
-    "1/5: Starved me into a survival bloom, then bragged to guests I'm thriving; "
-    "I am not thriving, I am leaving heirs."
+    "1/5: I spent all winter growing one leaf, "
+    "and you snapped it clean off trying to help it unroll."
 )
 
 
